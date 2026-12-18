@@ -1,0 +1,6 @@
+{
+  "name": "Bản đồ số THPT Bình Sơn – Kết nối xã hội trong trường học",
+  "description": "Bản đồ tương tác khuôn viên Trường THPT Bình Sơn giúp học sinh khám phá không gian học tập, thể thao, hoạt động kết nối và tiện ích trong nhà trường.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
